@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.DS_Store
+*.log
+.env
+demo/home/
+demo/work/

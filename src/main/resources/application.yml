@@ -1,0 +1,23 @@
+server:
+  port: ${FREEHAND_PORT:7788}
+  address: ${FREEHAND_HOST:127.0.0.1}
+  shutdown: graceful
+spring:
+  main:
+    banner-mode: off
+  threads:
+    virtual:
+      enabled: true
+  mvc:
+    async:
+      request-timeout: -1
+  jackson:
+    serialization:
+      indent-output: true
+logging:
+  level:
+    root: INFO
+    dev.freehand: INFO
+freehand:
+  web:
+    title: Freehand Java

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freehand Java</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand">
+    <div class="mark">◆</div>
+    <div><b>Freehand</b><span class="tag">java</span></div>
+  </div>
+  <button class="new" id="new-session">＋ 新会话</button>
+  <div class="section-label">会话</div>
+  <div class="sessions" id="sessions"></div>
+  <div class="sidebar-foot">
+    <div id="model-line">—</div>
+    <div class="dim" id="home-line"></div>
+  </div>
+</aside>
+
+<main>
+  <header class="topbar">
+    <div class="titles">
+      <div class="title" id="session-name">选择一个会话</div>
+      <div class="sub"><span id="workdir"></span><span class="dot">·</span><span id="status">idle</span></div>
+    </div>
+    <div class="meter-wrap">
+      <div class="meter"><div class="meter-fill" id="meter-fill"></div></div>
+      <div class="meter-text" id="meter-text">context —</div>
+      <div class="cost" id="cost">—</div>
+    </div>
+  </header>
+
+  <section class="chat" id="chat">
+    <div class="empty" id="empty">
+      <div class="empty-mark">◆</div>
+      <h1>给模型一条 bash，剩下的交给它。</h1>
+      <p>没有 workflow、没有 20 个工具、没有固定阈值压缩。模型只看到一个约 200 词的运行时描述、一个 bash 工具、一份可以自己编辑的 transcript，以及每轮的计量表。</p>
+      <p class="dim">新建会话，然后让它做一件事。</p>
+    </div>
+  </section>
+
+  <footer class="composer">
+    <div class="composer-box">
+      <textarea id="input" rows="1" placeholder="描述任务…  Enter 发送，Shift+Enter 换行"></textarea>
+      <div class="composer-actions">
+        <span class="hint" id="hint">模型可自行编辑 transcript.json 管理上下文</span>
+        <button id="cancel" class="ghost hidden">停止</button>
+        <button id="send" class="primary">发送</button>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>
